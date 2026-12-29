@@ -4,11 +4,12 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" height="56"></a>
+  <a href="#sur-mac-première-version"><img src="images/bouton-mac-fr.png" alt="Télécharger pour Mac" height="56"></a>
   <a href="#sous-linux-première-version-pas-encore-testée"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" height="56"></a>
 </p>
 
 <p align="center">
-  Windows 10 et 11 · Linux, pas encore testé · macOS, bientôt<br>
+  Windows 10 et 11 · Mac à puce Apple, première version · Linux, pas encore testé<br>
   Gratuit · Sans compte ni suivi · En français et en anglais<br>
   <a href="README.en.md">Read this page in English</a>
 </p>
@@ -94,9 +95,24 @@ Ce qui manque sous Linux :
 - la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici ;
 - les icônes du bureau, cachées par le décor tant qu’il est en marche ; l’encoche, elle, se place sous la barre du haut.
 
-### Sur Mac (bientôt)
+### Sur Mac (première version)
 
-La version pour Mac à puce Apple est en préparation. Elle n’est pas encore téléchargeable : elle apparaîtra ici dès qu’elle aura tourné sur un vrai Mac.
+> [!WARNING]
+> Cette version a tourné sur un seul Mac, un MacBook M3 avec macOS 26. Elle est faite pour les Mac à puce Apple, avec macOS 14 ou plus récent.
+
+1. [Téléchargez le fichier `Bidulier-1.20.0.dmg`](../../releases/download/v1.20.0/Bidulier-1.20.0.dmg).
+2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
+3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ».
+
+> [!NOTE]
+> **Les widgets de macOS et ceux de Bidulier ne se voient pas : ils peuvent se chevaucher sur le bureau.** Déplacez les uns ou les autres, ou masquez ceux de macOS dans Réglages Système, « Bureau et Dock », à la section des widgets.
+
+Ce qui manque sur Mac :
+
+- les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents, le temps par application et le volume par application ;
+- la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici.
+
+L’encoche de Bidulier se place sous la barre des menus.
 
 ## Vos données restent chez vous
 
