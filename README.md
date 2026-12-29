@@ -1,13 +1,75 @@
-# Bidulier
+<p align="center">
+  <img src="images/banniere-fr.webp" alt="Bidulier : des widgets, des décors animés et un bureau bien rangé. Gratuit." width="100%">
+</p>
 
-Des widgets, des zones pour ranger les fichiers du bureau, une encoche, un dock et des fonds d'écran animés. Gratuit, sans compte ni suivi.
+<p align="center">
+  <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" height="56"></a>
+</p>
 
-Offert pour l'instant sur Windows 10 et 11.
+<p align="center">
+  Windows 10 et 11 · Gratuit · Sans compte ni suivi · En français et en anglais<br>
+  <a href="README.en.md">Read this page in English</a>
+</p>
 
-**[Télécharger la dernière version](../../releases/latest)** : pour Windows, prenez le fichier `Bidulier-Setup-….exe`.
+![Un bureau avec l’horloge, la météo, les tâches, la musique, le calendrier et le dock](images/bureau-fr.webp)
 
-Bidulier n'a pas encore de certificat reconnu par Windows. Au premier téléchargement, Windows peut afficher « Windows a protégé votre ordinateur » : choisissez « Informations complémentaires », puis « Exécuter quand même ». Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les propose.
+Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur votre bureau : l’heure, la météo, votre musique et vos fichiers y ont chacun leur place.
 
----
+## Dix-neuf widgets, à la taille que vous voulez
 
-Widgets, zones to tidy desktop files, a notch, a dock and live wallpapers. Currently available for Windows 10 and 11. Free, with no account and no tracking. [Download the latest version](../../releases/latest).
+![Habitudes, notes, compte à rebours, temps de jeu, volume par application, presse-papiers, batteries et état du PC](images/widgets-fr.webp)
+
+- **Au quotidien :** horloge, météo, calendrier, prochains événements, tâches, habitudes, notes rapides, compte à rebours, photos
+- **Le PC :** état du PC, batteries sans fil, volume par application, presse-papiers, étagère à fichiers, temps par application, alimentation
+- **Les loisirs :** musique, temps de jeu, jeux récents
+
+Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud.
+
+## Vingt décors animés
+
+![Les vingt décors de Bidulier : paysages, abstraits et espace](images/decors-fr.webp)
+
+Leur lumière peut suivre l’heure, de l’aube à la nuit.
+
+![Le décor Fjord, du matin à la nuit](images/lumiere.webp)
+
+Changez leurs couleurs, laissez Bidulier en choisir un au hasard, ou gardez votre propre fond d’écran. Le décor s’arrête quand une fenêtre le cache.
+
+![La page Décor des réglages](images/decor-fr.webp)
+
+## Des zones pour ranger vos fichiers
+
+![Trois zones de fichiers sur le bureau : Projets, Photos et À trier](images/zones-fr.webp)
+
+Regroupez les icônes du bureau dans des zones à votre nom. Vos fichiers restent sur le bureau. Un double-clic dans le vide cache toutes les icônes, un autre les ramène.
+
+## Une encoche en haut de l’écran
+
+| Musique | Contrôles |
+|---|---|
+| ![L’onglet Musique de l’encoche](images/musique-fr.webp) | ![L’onglet Contrôles de l’encoche](images/controles-fr.webp) |
+
+Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre presse-papiers, vos téléchargements, un minuteur et vos rappels.
+
+## Et aussi
+
+- **Un dock** pour vos applications préférées, en bas ou sur un côté.
+- **Plusieurs écrans** : le même décor partout, un seul grand dessin, ou un décor par écran.
+- **Quatre styles** de widgets : verre dépoli, plein, coloré ou sans fond.
+
+## Installer
+
+1. [Téléchargez la dernière version](../../releases/latest) : le fichier `Bidulier-Setup-….exe`.
+2. Ouvrez-le. Il ne demande pas de droits d’administrateur.
+3. Suivez l’accueil : vous choisissez votre décor et vos widgets.
+
+> [!NOTE]
+> Bidulier n’a pas encore de certificat reconnu par Windows. Au premier téléchargement, Windows peut afficher « Windows a protégé votre ordinateur » : choisissez « Informations complémentaires », puis « Exécuter quand même ».
+
+Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les propose.
+
+## Vos données restent chez vous
+
+Bidulier n’a ni compte, ni publicité, ni suivi. Vos notes, vos tâches, votre temps de jeu et vos réglages restent sur votre ordinateur. Il va sur Internet seulement pour la météo de la ville que vous choisissez, les calendriers que vous branchez et ses mises à jour.
+
+<sub>Météo : <a href="https://open-meteo.com/">Open-Meteo</a>. Les captures montrent des données d’exemple.</sub>
