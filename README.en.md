@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Windows 10 and 11 · Free · No account, no tracking · In English and French<br>
+  Windows 10 and 11, and <a href="#on-linux-first-version-not-tested-yet">Linux (not tested yet)</a> · Free · No account, no tracking · In English and French<br>
   <a href="README.md">Lire cette page en français</a>
 </p>
 
@@ -59,6 +59,8 @@ Hover over it to open it. It also keeps your clipboard, downloads, a timer and y
 
 ## Install
 
+### On Windows
+
 1. [Download the latest version](../../releases/latest): the `Bidulier-Setup-….exe` file.
 2. Open it. It does not ask for administrator rights.
 3. Follow the welcome steps to choose your wallpaper and widgets.
@@ -67,6 +69,28 @@ Hover over it to open it. It also keeps your clipboard, downloads, a timer and y
 > Bidulier does not have a certificate recognized by Windows yet. On the first download, Windows may show “Windows protected your PC”: choose “More info”, then “Run anyway”.
 
 After that, Bidulier looks for its own updates, checks their signature and offers them to you.
+
+### On Linux (first version, not tested yet)
+
+> [!WARNING]
+> This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
+
+1. [Download the Flatpak](../../releases/download/v1.20.0/Bidulier-1.20.0.flatpak): the `Bidulier-1.20.0.flatpak` file, for Intel and AMD processors (x86-64).
+2. Open a terminal in the folder where you saved it, then run:
+
+```sh
+sudo apt install flatpak
+flatpak install --user ./Bidulier-1.20.0.flatpak
+flatpak run io.github.petribloom.Bidulier
+```
+
+The first install also downloads GNOME components, up to about 1 GB.
+
+What is missing on Linux:
+
+- file zones, the file shelf, the clipboard, play time, recent games and time per app;
+- in-app updates: come back here to download the new version;
+- desktop icons, which the wallpaper hides while it is running; the notch sits below the top bar.
 
 ## Your data stays with you
 

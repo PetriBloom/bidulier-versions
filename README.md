@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Windows 10 et 11 · Gratuit · Sans compte ni suivi · En français et en anglais<br>
+  Windows 10 et 11, et <a href="#sous-linux-première-version-pas-encore-testée">Linux (pas encore testé)</a> · Gratuit · Sans compte ni suivi · En français et en anglais<br>
   <a href="README.en.md">Read this page in English</a>
 </p>
 
@@ -59,6 +59,8 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 
 ## Installer
 
+### Sous Windows
+
 1. [Téléchargez la dernière version](../../releases/latest) : le fichier `Bidulier-Setup-….exe`.
 2. Ouvrez-le. Il ne demande pas de droits d’administrateur.
 3. Suivez l’accueil : vous choisissez votre décor et vos widgets.
@@ -67,6 +69,28 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 > Bidulier n’a pas encore de certificat reconnu par Windows. Au premier téléchargement, Windows peut afficher « Windows a protégé votre ordinateur » : choisissez « Informations complémentaires », puis « Exécuter quand même ».
 
 Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les propose.
+
+### Sous Linux (première version, pas encore testée)
+
+> [!WARNING]
+> Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
+
+1. [Téléchargez le Flatpak](../../releases/download/v1.20.0/Bidulier-1.20.0.flatpak) : le fichier `Bidulier-1.20.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
+2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
+
+```sh
+sudo apt install flatpak
+flatpak install --user ./Bidulier-1.20.0.flatpak
+flatpak run io.github.petribloom.Bidulier
+```
+
+La première installation télécharge aussi des composants de GNOME, jusqu’à environ 1 Go.
+
+Ce qui manque sous Linux :
+
+- les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents et le temps par application ;
+- la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici ;
+- les icônes du bureau, cachées par le décor tant qu’il est en marche ; l’encoche, elle, se place sous la barre du haut.
 
 ## Vos données restent chez vous
 
