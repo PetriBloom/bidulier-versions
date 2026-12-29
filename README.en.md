@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" height="56"></a>
-  <a href="#on-mac-first-version"><img src="images/bouton-mac-en.png" alt="Download for Mac" height="56"></a>
+  <a href="#on-mac-apple-silicon-and-intel"><img src="images/bouton-mac-en.png" alt="Download for Mac" height="56"></a>
   <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" height="56"></a>
 </p>
 
 <p align="center">
-  Windows 10 and 11 · Macs with Apple silicon, first version · Linux, not tested yet<br>
+  Windows 10 and 11 · Macs, Apple silicon and Intel · Linux, not tested yet<br>
   Free · No account, no tracking · In English and French<br>
   <a href="README.md">Lire cette page en français</a>
 </p>
@@ -28,7 +28,7 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 ![Batteries, today’s date, snow and rain, two days hour by hour](images/journee-en.webp)
 
-**New in 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
+**New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars.
 
@@ -82,12 +82,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.21.0/Bidulier-1.21.0.flatpak): the `Bidulier-1.21.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.22.0/Bidulier-1.22.0.flatpak): the `Bidulier-1.22.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.21.0.flatpak
+flatpak install --user ./Bidulier-1.22.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -96,25 +96,30 @@ The first install also downloads GNOME components, up to about 1 GB.
 What is missing on Linux:
 
 - file zones, the file shelf, the clipboard, play time, recent games and time per app;
-- in-app updates: come back here to download the new version;
+- installing updates: Bidulier tells you when a new version is out, but you install it yourself;
 - desktop icons, which the wallpaper hides while it is running; the notch sits below the top bar.
 
-### On Mac (first version)
+### On Mac (Apple silicon and Intel)
 
 > [!WARNING]
-> This version has run on a single Mac, an M3 MacBook with macOS 26. It is made for Macs with Apple silicon, on macOS 14 or later.
+> This version has run on a single Mac, an M3 MacBook with macOS 26. The same file is made for Intel Macs too, but it **has not been tested on a real Intel Mac yet**. It needs macOS 14 or later.
 
-1. [Download the `Bidulier-1.21.0.dmg` file](../../releases/download/v1.21.0/Bidulier-1.21.0.dmg).
+1. [Download the `Bidulier-1.22.0.dmg` file](../../releases/download/v1.22.0/Bidulier-1.22.0.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”.
 
 > [!NOTE]
 > **macOS widgets and Bidulier widgets can’t see each other, so they may overlap on the desktop.** Move either one, or hide the macOS ones in System Settings, “Desktop & Dock”: under “Show Widgets”, uncheck “On Desktop”.
 
+**File zones:** macOS asks for permission to control the Finder, to arrange your icons. Zones do not work with desktop stacks and cannot be folded.
+
+**Hide the widgets:** Control + Option + Command + B, or the Bidulier menu. Do it again to bring them back.
+
+**Updates:** Bidulier tells you when a new version is out and opens its download. Then drag it to Applications.
+
 What is missing on Mac:
 
-- file zones, the file shelf, the clipboard, play time, recent games, time per app and volume by app;
-- in-app updates: come back here to download the new version.
+- the file shelf, the clipboard, play time, recent games, time per app and volume by app.
 
 The Bidulier notch sits below the menu bar.
 
