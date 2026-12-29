@@ -1,0 +1,38 @@
+# Un installateur déposé sur la branche « depot » est signé, puis publié. Les actions d'un dépôt public sont gratuites.
+name: Publier
+on:
+  push:
+    branches: [depot]
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: outils
+          ref: main
+      - uses: actions/checkout@v7
+        with:
+          path: depot
+          ref: depot
+      - name: Signer
+        env:
+          CLE_SIGNATURE: ${{ secrets.CLE_SIGNATURE }}
+        run: |
+          [ "$(ls depot/*.exe | wc -l)" = 1 ]
+          node outils/signe.mjs "$(ls depot/Bidulier-Setup-*.exe)" "$(cat outils/cle-publique.txt)"
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=$(ls depot/Bidulier-Setup-*.exe); v=${f##*-}; v=${v%.exe}
+          # Une version déjà publiée ne change plus jamais, et on ne revient pas en arrière.
+          last=$(gh release list -R "$GITHUB_REPOSITORY" --exclude-drafts --limit 1 --json tagName -q '.[0].tagName // "v0.0.0"')
+          [ "$last" != "v$v" ] && [ "$(printf '%s\n' "$last" "v$v" | sort -V | tail -1)" = "v$v" ] || { echo "::error::La $last est déjà publiée"; exit 1; }
+          # Un brouillon d'abord : la version ne devient visible qu'avec ses deux fichiers.
+          gh release create "v$v" "$f" depot/maj.txt -R "$GITHUB_REPOSITORY" --target main --title "Bidulier $v" --notes "Windows 10 et 11." --draft
+          gh release edit "v$v" -R "$GITHUB_REPOSITORY" --draft=false --latest
