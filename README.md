@@ -4,10 +4,12 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" height="56"></a>
+  <a href="#sous-linux-première-version-pas-encore-testée"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" height="56"></a>
 </p>
 
 <p align="center">
-  Windows 10 et 11, et <a href="#sous-linux-première-version-pas-encore-testée">Linux (pas encore testé)</a> · Gratuit · Sans compte ni suivi · En français et en anglais<br>
+  Windows 10 et 11 · Linux, pas encore testé · macOS, bientôt<br>
+  Gratuit · Sans compte ni suivi · En français et en anglais<br>
   <a href="README.en.md">Read this page in English</a>
 </p>
 
@@ -91,6 +93,10 @@ Ce qui manque sous Linux :
 - les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents et le temps par application ;
 - la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici ;
 - les icônes du bureau, cachées par le décor tant qu’il est en marche ; l’encoche, elle, se place sous la barre du haut.
+
+### Sur Mac (bientôt)
+
+La version pour Mac à puce Apple est en préparation. Elle n’est pas encore téléchargeable : elle apparaîtra ici dès qu’elle aura tourné sur un vrai Mac.
 
 ## Vos données restent chez vous
 

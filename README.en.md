@@ -4,10 +4,12 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" height="56"></a>
+  <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" height="56"></a>
 </p>
 
 <p align="center">
-  Windows 10 and 11, and <a href="#on-linux-first-version-not-tested-yet">Linux (not tested yet)</a> · Free · No account, no tracking · In English and French<br>
+  Windows 10 and 11 · Linux, not tested yet · macOS, coming soon<br>
+  Free · No account, no tracking · In English and French<br>
   <a href="README.md">Lire cette page en français</a>
 </p>
 
@@ -91,6 +93,10 @@ What is missing on Linux:
 - file zones, the file shelf, the clipboard, play time, recent games and time per app;
 - in-app updates: come back here to download the new version;
 - desktop icons, which the wallpaper hides while it is running; the notch sits below the top bar.
+
+### On Mac (coming soon)
+
+The version for Macs with Apple silicon is in the works. You can’t download it yet: it will appear here once it has run on a real Mac.
 
 ## Your data stays with you
 
