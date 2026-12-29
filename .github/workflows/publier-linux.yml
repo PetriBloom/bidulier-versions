@@ -1,0 +1,24 @@
+# Un Flatpak déposé sur la branche « depot-linux » s'ajoute à la version du même numéro, déjà publiée pour Windows. maj.txt et l'installateur ne changent pas.
+name: Publier pour Linux
+on:
+  push:
+    branches: [depot-linux]
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "$(ls *.flatpak | wc -l)" = 1 ]
+          f=$(ls Bidulier-*.flatpak); v=${f#Bidulier-}; v=${v%.flatpak}
+          # Sans --clobber : un fichier publié ne change plus jamais.
+          gh release upload "v$v" "$f" -R "$GITHUB_REPOSITORY"
+          printf '%s\n\n%s\n' "Windows 10 et 11 : \`Bidulier-Setup-$v.exe\`." "Linux (GNOME) : \`$f\`, première version, pas encore testée sur un vrai ordinateur. Voir la page d'accueil du projet." > notes.md
+          gh release edit "v$v" -R "$GITHUB_REPOSITORY" --notes-file notes.md
