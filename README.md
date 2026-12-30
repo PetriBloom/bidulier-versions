@@ -52,7 +52,7 @@ Changez leurs couleurs, laissez Bidulier en choisir un au hasard, ou gardez votr
 - **Ensemble :** les grandes couleurs, la clarté et le contraste de tout le dessin.
 - **En détail :** cliquez sur une partie du dessin et changez sa couleur, pour toute la journée ou pour un seul moment.
 
-Les photos, le contraste et le détail sont nouveaux dans la 1.25.0, sur Windows ; Mac et Linux suivront.
+Les photos, le contraste et le détail sont nouveaux dans la 1.25.0 pour les trois systèmes.
 
 ## Des zones pour ranger vos fichiers
 
@@ -70,7 +70,7 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 
 ![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
 
-Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Nouveau dans la 1.23.0, sur Windows et Linux ; la version Mac suivra.
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle.
 
 ![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
@@ -98,12 +98,12 @@ Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les
 > [!WARNING]
 > Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
 
-1. [Téléchargez le Flatpak](../../releases/download/v1.24.0/Bidulier-1.24.0.flatpak) : le fichier `Bidulier-1.24.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
+1. [Téléchargez le Flatpak](../../releases/download/v1.25.0/Bidulier-1.25.0.flatpak) : le fichier `Bidulier-1.25.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
 2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.24.0.flatpak
+flatpak install --user ./Bidulier-1.25.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -118,11 +118,11 @@ Ce qui manque sous Linux :
 ### Sur Mac (puce Apple et Intel)
 
 > [!WARNING]
-> Cette version a tourné sur un seul Mac, un MacBook M3 avec macOS 26. Le même fichier convient aux Mac Intel, mais il **n’a pas encore été testé sur un vrai Mac Intel**. Il faut macOS 14 ou plus récent.
+> Bidulier n’a tourné que sur deux Mac : un MacBook M3 avec macOS 26, et un Mac Intel avec macOS 12. **Les nouveautés de la 1.25.0 n’ont pas encore été essayées sur un Mac.** Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
 
-1. [Téléchargez le fichier `Bidulier-1.22.0.dmg`](../../releases/download/v1.22.0/Bidulier-1.22.0.dmg).
+1. [Téléchargez le fichier `Bidulier-1.25.0.dmg`](../../releases/download/v1.25.0/Bidulier-1.25.0.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
-3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ».
+3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ». Sur macOS 12, c’est dans Préférences Système, « Sécurité et confidentialité », onglet « Général ».
 
 > [!NOTE]
 > **Les widgets de macOS et ceux de Bidulier ne se voient pas : ils peuvent se chevaucher sur le bureau.** Déplacez les uns ou les autres, ou masquez ceux de macOS dans Réglages Système, « Bureau et Dock », à la section des widgets.
