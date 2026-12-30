@@ -30,7 +30,7 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
-**New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget.
+**New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget, including AirPods and their case on Mac from 1.26.1.
 
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
@@ -122,7 +122,7 @@ What is missing on Linux:
 > [!WARNING]
 > Tested on an M3 MacBook with macOS 26 (version 1.26.0) and on an Intel Mac with macOS 12 (version 1.22.1). The same file works for both chips. It needs macOS 12 or later.
 
-1. [Download the `Bidulier-1.26.0.dmg` file](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
+1. [Download the `Bidulier-1.26.1.dmg` file](../../releases/download/v1.26.1/Bidulier-1.26.1.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”. On macOS 12, it is in System Preferences, “Security & Privacy”, “General” tab.
 
