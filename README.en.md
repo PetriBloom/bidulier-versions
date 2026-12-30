@@ -30,7 +30,16 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
-**New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget.
+**New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget, including AirPods and their case on Mac from 1.26.1.
+
+**New in 1.27.0, on Windows:** the Batteries widget also shows Logitech devices connected through their USB receiver.
+
+![Volume by app in three designs, Spotlight, Mixer and Rings, and play time open on Total](images/volume-jeux-en.webp)
+
+**New in 1.29.0:**
+
+- **Volume by app** comes in three designs: Spotlight, Mixer or Rings (Windows; Linux coming soon).
+- **Play time** has a Total tab that includes your Steam hours. For other stores, enter your earlier hours. You also choose which periods to show and where the game list goes (Windows).
 
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
@@ -62,6 +71,10 @@ Photos, contrast and detail are new in 1.25.0 on all three systems.
 
 Group your desktop icons in zones that you name. Your files stay on the desktop. Double-click an empty spot to hide every icon, and again to bring them back.
 
+Pick one of two styles: **Veil**, a light background with no outline, shown above, or **Shelf**, with a shelf under each row of icons, shown below. You can also join neighboring zones into a single set.
+
+![The same three zones in the Shelf style, with a shelf under each row of icons](images/zones-etagere-en.webp)
+
 ## A notch at the top of the screen
 
 | Music | Controls |
@@ -88,7 +101,7 @@ Drag it anywhere along the top of the screen, then pick its colour and the colou
 
 1. [Download the latest version](../../releases/latest): the `Bidulier-Setup-….exe` file.
 2. Open it. It does not ask for administrator rights.
-3. Follow the welcome steps to choose your wallpaper and widgets.
+3. Follow the welcome steps to choose your wallpaper, its colours, your widgets, your notch and how your desktop looks. You can change it all later in the settings.
 
 > [!NOTE]
 > Bidulier does not have a certificate recognized by Windows yet. On the first download, Windows may show “Windows protected your PC”: choose “More info”, then “Run anyway”.
@@ -100,12 +113,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.26.0/Bidulier-1.26.0.flatpak): the `Bidulier-1.26.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.26.1/Bidulier-1.26.1.flatpak): the `Bidulier-1.26.1.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.26.0.flatpak
+flatpak install --user ./Bidulier-1.26.1.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -122,7 +135,7 @@ What is missing on Linux:
 > [!WARNING]
 > Tested on an M3 MacBook with macOS 26 (version 1.26.0) and on an Intel Mac with macOS 12 (version 1.22.1). The same file works for both chips. It needs macOS 12 or later.
 
-1. [Download the `Bidulier-1.26.0.dmg` file](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
+1. [Download the `Bidulier-1.26.1.dmg` file](../../releases/download/v1.26.1/Bidulier-1.26.1.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”. On macOS 12, it is in System Preferences, “Security & Privacy”, “General” tab.
 

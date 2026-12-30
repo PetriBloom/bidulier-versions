@@ -30,7 +30,16 @@ Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur vo
 
 **Nouveau depuis la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
 
-**Nouveau dans la 1.26.0 :** Bidulier demande moins de processeur et de mémoire, et un éclair montre ce qui est en charge dans le widget Batteries.
+**Nouveau dans la 1.26.0 :** Bidulier demande moins de processeur et de mémoire, et un éclair montre ce qui est en charge dans le widget Batteries, AirPods et étui compris sur Mac dès la 1.26.1.
+
+**Nouveau dans la 1.27.0, sous Windows :** le widget Batteries montre aussi les appareils Logitech branchés par leur clé USB.
+
+![Volume par application en trois dessins, En vedette, Console et Anneaux, et le temps de jeu ouvert sur Total](images/volume-jeux-fr.webp)
+
+**Nouveau dans la 1.29.0 :**
+
+- **Volume par application** a trois dessins au choix : En vedette, Console ou Anneaux (Windows ; Linux suivra bientôt).
+- **Temps de jeu** a un onglet Total, qui comprend vos heures sur Steam. Pour les autres boutiques, écrivez vos heures d’avant. Vous choisissez aussi les périodes montrées et la place de la liste des jeux (Windows).
 
 Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud, chacun dans la couleur de votre choix. Pour la météo, écrivez le nom de votre ville ou utilisez votre position (dès la 1.23.0).
 
@@ -62,6 +71,10 @@ Les photos, le contraste et le détail sont nouveaux dans la 1.25.0 pour les tro
 
 Regroupez les icônes du bureau dans des zones à votre nom. Vos fichiers restent sur le bureau. Un double-clic dans le vide cache toutes les icônes, un autre les ramène.
 
+Deux styles au choix : **Voile**, un fond léger sans contour, ci-dessus, ou **Étagère**, des tablettes sous les icônes, ci-dessous. Vous pouvez aussi coller les zones voisines en un seul ensemble.
+
+![Les trois mêmes zones dans le style Étagère, avec une tablette sous chaque rangée d’icônes](images/zones-etagere-fr.webp)
+
 ## Une encoche en haut de l’écran
 
 | Musique | Contrôles |
@@ -88,7 +101,7 @@ Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et 
 
 1. [Téléchargez la dernière version](../../releases/latest) : le fichier `Bidulier-Setup-….exe`.
 2. Ouvrez-le. Il ne demande pas de droits d’administrateur.
-3. Suivez l’accueil : vous choisissez votre décor et vos widgets.
+3. Suivez l’accueil : vous choisissez votre décor, ses couleurs, vos widgets, votre encoche et l’allure de votre bureau. Tout se change ensuite dans les réglages.
 
 > [!NOTE]
 > Bidulier n’a pas encore de certificat reconnu par Windows. Au premier téléchargement, Windows peut afficher « Windows a protégé votre ordinateur » : choisissez « Informations complémentaires », puis « Exécuter quand même ».
@@ -100,12 +113,12 @@ Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les
 > [!WARNING]
 > Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
 
-1. [Téléchargez le Flatpak](../../releases/download/v1.26.0/Bidulier-1.26.0.flatpak) : le fichier `Bidulier-1.26.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
+1. [Téléchargez le Flatpak](../../releases/download/v1.26.1/Bidulier-1.26.1.flatpak) : le fichier `Bidulier-1.26.1.flatpak`, pour les processeurs Intel et AMD (x86-64).
 2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.26.0.flatpak
+flatpak install --user ./Bidulier-1.26.1.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -122,7 +135,7 @@ Ce qui manque sous Linux :
 > [!WARNING]
 > Essayé sur un MacBook M3 avec macOS 26 (version 1.26.0) et sur un Mac Intel avec macOS 12 (version 1.22.1). Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
 
-1. [Téléchargez le fichier `Bidulier-1.26.0.dmg`](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
+1. [Téléchargez le fichier `Bidulier-1.26.1.dmg`](../../releases/download/v1.26.1/Bidulier-1.26.1.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
 3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ». Sur macOS 12, c’est dans Préférences Système, « Sécurité et confidentialité », onglet « Général ».
 
