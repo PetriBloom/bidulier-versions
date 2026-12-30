@@ -30,6 +30,8 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
+**New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget.
+
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
 ## Twenty live wallpapers
@@ -70,7 +72,7 @@ Hover over it to open it. It also keeps your clipboard, downloads, a timer and y
 
 ![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
 
-Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it.
+Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it. On a MacBook with a notch, it can touch the real one (from 1.26.0).
 
 ![Three open notches: glass, yellow and plum](images/encoche-couleurs-en.webp)
 

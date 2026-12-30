@@ -30,6 +30,8 @@ Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur vo
 
 **Nouveau depuis la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
 
+**Nouveau dans la 1.26.0 :** Bidulier demande moins de processeur et de mémoire, et un éclair montre ce qui est en charge dans le widget Batteries.
+
 Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud, chacun dans la couleur de votre choix. Pour la météo, écrivez le nom de votre ville ou utilisez votre position (dès la 1.23.0).
 
 ## Vingt décors animés
@@ -70,7 +72,7 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 
 ![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
 
-Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle.
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Sur un MacBook à encoche, elle peut toucher la vraie (dès la 1.26.0).
 
 ![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
