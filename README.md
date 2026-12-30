@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" height="56"></a>
-  <a href="#sur-mac-première-version"><img src="images/bouton-mac-fr.png" alt="Télécharger pour Mac" height="56"></a>
-  <a href="#sous-linux-première-version-pas-encore-testée"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" height="56"></a>
+  <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" width="270"></a>
+  <a href="#sur-mac-puce-apple-et-intel"><img src="images/bouton-mac-fr.png" alt="Télécharger pour Mac" width="270"></a>
+  <a href="#sous-linux-première-version-pas-encore-testée"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" width="270"></a>
 </p>
 
 <p align="center">
-  Windows 10 et 11 · Mac à puce Apple, première version · Linux, pas encore testé<br>
+  Windows 10 et 11 · Mac, puce Apple et Intel · Linux, pas encore testé<br>
   Gratuit · Sans compte ni suivi · En français et en anglais<br>
   <a href="README.en.md">Read this page in English</a>
 </p>
@@ -28,9 +28,9 @@ Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur vo
 
 ![Batteries, date du jour, neige et pluie, deux jours heure par heure](images/journee-fr.webp)
 
-**Nouveau dans la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
+**Nouveau depuis la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
 
-Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud.
+Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud, chacun dans la couleur de votre choix. Pour la météo, écrivez le nom de votre ville ou utilisez votre position (dès la 1.23.0).
 
 ## Vingt décors animés
 
@@ -43,6 +43,16 @@ Leur lumière peut suivre l’heure, de l’aube à la nuit.
 Changez leurs couleurs, laissez Bidulier en choisir un au hasard, ou gardez votre propre fond d’écran. Le décor s’arrête quand une fenêtre le cache.
 
 ![La page Décor des réglages](images/decor-fr.webp)
+
+### Vos propres couleurs
+
+![Le décor Forêt en rose, avec la page Couleurs ouverte sur « En détail »](images/couleurs-fr.webp)
+
+- **Palettes :** une palette toute prête, ou les couleurs d’une de vos photos. La photo reste sur votre ordinateur.
+- **Ensemble :** les grandes couleurs, la clarté et le contraste de tout le dessin.
+- **En détail :** cliquez sur une partie du dessin et changez sa couleur, pour toute la journée ou pour un seul moment.
+
+Les photos, le contraste et le détail sont nouveaux dans la 1.25.0, sur Windows ; Mac et Linux suivront.
 
 ## Des zones pour ranger vos fichiers
 
@@ -57,6 +67,12 @@ Regroupez les icônes du bureau dans des zones à votre nom. Vos fichiers resten
 | ![L’onglet Musique de l’encoche](images/musique-fr.webp) | ![L’onglet Contrôles de l’encoche](images/controles-fr.webp) |
 
 Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre presse-papiers, vos téléchargements, un minuteur et vos rappels.
+
+![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
+
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Nouveau dans la 1.23.0, sur Windows et Linux ; la version Mac suivra.
+
+![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
 ## Et aussi
 
@@ -82,12 +98,12 @@ Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les
 > [!WARNING]
 > Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
 
-1. [Téléchargez le Flatpak](../../releases/download/v1.21.0/Bidulier-1.21.0.flatpak) : le fichier `Bidulier-1.21.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
+1. [Téléchargez le Flatpak](../../releases/download/v1.24.0/Bidulier-1.24.0.flatpak) : le fichier `Bidulier-1.24.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
 2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.21.0.flatpak
+flatpak install --user ./Bidulier-1.24.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -96,30 +112,35 @@ La première installation télécharge aussi des composants de GNOME, jusqu’à
 Ce qui manque sous Linux :
 
 - les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents et le temps par application ;
-- la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici ;
+- l’installation des mises à jour : Bidulier vous dit quand une nouvelle version est sortie, mais il faut l’installer vous-même ;
 - les icônes du bureau, cachées par le décor tant qu’il est en marche ; l’encoche, elle, se place sous la barre du haut.
 
-### Sur Mac (première version)
+### Sur Mac (puce Apple et Intel)
 
 > [!WARNING]
-> Cette version a tourné sur un seul Mac, un MacBook M3 avec macOS 26. Elle est faite pour les Mac à puce Apple, avec macOS 14 ou plus récent.
+> Cette version a tourné sur un seul Mac, un MacBook M3 avec macOS 26. Le même fichier convient aux Mac Intel, mais il **n’a pas encore été testé sur un vrai Mac Intel**. Il faut macOS 14 ou plus récent.
 
-1. [Téléchargez le fichier `Bidulier-1.21.0.dmg`](../../releases/download/v1.21.0/Bidulier-1.21.0.dmg).
+1. [Téléchargez le fichier `Bidulier-1.22.0.dmg`](../../releases/download/v1.22.0/Bidulier-1.22.0.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
 3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ».
 
 > [!NOTE]
 > **Les widgets de macOS et ceux de Bidulier ne se voient pas : ils peuvent se chevaucher sur le bureau.** Déplacez les uns ou les autres, ou masquez ceux de macOS dans Réglages Système, « Bureau et Dock », à la section des widgets.
 
+**Zones de fichiers :** macOS demande la permission de contrôler le Finder, pour ranger vos icônes. Les zones ne marchent pas avec les piles du bureau et ne se replient pas.
+
+**Cacher les widgets :** Contrôle + Option + Commande + B, ou le menu de Bidulier. Refaites-le pour les ramener.
+
+**Mises à jour :** Bidulier vous dit quand une nouvelle version est sortie et ouvre son téléchargement. Il reste à la glisser dans Applications.
+
 Ce qui manque sur Mac :
 
-- les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents, le temps par application et le volume par application ;
-- la mise à jour par l’application : il faut revenir télécharger la nouvelle version ici.
+- l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents, le temps par application et le volume par application.
 
 L’encoche de Bidulier se place sous la barre des menus.
 
 ## Vos données restent chez vous
 
-Bidulier n’a ni compte, ni publicité, ni suivi. Vos notes, vos tâches, votre temps de jeu et vos réglages restent sur votre ordinateur. Il va sur Internet seulement pour la météo de la ville que vous choisissez, les calendriers que vous branchez et ses mises à jour.
+Bidulier n’a ni compte, ni publicité, ni suivi. Vos notes, vos tâches, votre temps de jeu et vos réglages restent sur votre ordinateur. Il va sur Internet seulement pour la météo de l’endroit que vous choisissez, les calendriers que vous branchez et ses mises à jour. Si vous utilisez votre position, elle est prise seulement quand vous cliquez, puis arrondie à environ 1 km.
 
 <sub>Météo : <a href="https://open-meteo.com/">Open-Meteo</a>. Les captures montrent des données d’exemple.</sub>

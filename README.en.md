@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" height="56"></a>
-  <a href="#on-mac-first-version"><img src="images/bouton-mac-en.png" alt="Download for Mac" height="56"></a>
-  <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" height="56"></a>
+  <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" width="270"></a>
+  <a href="#on-mac-apple-silicon-and-intel"><img src="images/bouton-mac-en.png" alt="Download for Mac" width="270"></a>
+  <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" width="270"></a>
 </p>
 
 <p align="center">
-  Windows 10 and 11 · Macs with Apple silicon, first version · Linux, not tested yet<br>
+  Windows 10 and 11 · Macs, Apple silicon and Intel · Linux, not tested yet<br>
   Free · No account, no tracking · In English and French<br>
   <a href="README.md">Lire cette page en français</a>
 </p>
@@ -28,9 +28,9 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 ![Batteries, today’s date, snow and rain, two days hour by hour](images/journee-en.webp)
 
-**New in 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
+**New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
-Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars.
+Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
 ## Twenty live wallpapers
 
@@ -43,6 +43,16 @@ Their light can follow the time of day, from dawn to night.
 Change their colours, let Bidulier pick one at random, or keep your own wallpaper. The animation stops when a window covers it.
 
 ![The Wallpaper page in the settings](images/decor-en.webp)
+
+### Your own colours
+
+![The Forest wallpaper in pink, with the Colors page open on “In detail”](images/couleurs-en.webp)
+
+- **Palettes:** a ready-made palette, or the colours of one of your photos. The photo stays on your computer.
+- **Overall:** the main colours, lightness and contrast of the whole drawing.
+- **In detail:** click part of the drawing and change its colour, all day or at one time of day only.
+
+Photos, contrast and detail are new in 1.25.0, on Windows; Mac and Linux will follow.
 
 ## Zones to tidy your files
 
@@ -57,6 +67,12 @@ Group your desktop icons in zones that you name. Your files stay on the desktop.
 | ![The Music tab of the notch](images/musique-en.webp) | ![The Controls tab of the notch](images/controles-en.webp) |
 
 Hover over it to open it. It also keeps your clipboard, downloads, a timer and your reminders close at hand.
+
+![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
+
+Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it. New in 1.23.0, on Windows and Linux; the Mac version will follow.
+
+![Three open notches: glass, yellow and plum](images/encoche-couleurs-en.webp)
 
 ## And more
 
@@ -82,12 +98,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.21.0/Bidulier-1.21.0.flatpak): the `Bidulier-1.21.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.24.0/Bidulier-1.24.0.flatpak): the `Bidulier-1.24.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.21.0.flatpak
+flatpak install --user ./Bidulier-1.24.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -96,30 +112,35 @@ The first install also downloads GNOME components, up to about 1 GB.
 What is missing on Linux:
 
 - file zones, the file shelf, the clipboard, play time, recent games and time per app;
-- in-app updates: come back here to download the new version;
+- installing updates: Bidulier tells you when a new version is out, but you install it yourself;
 - desktop icons, which the wallpaper hides while it is running; the notch sits below the top bar.
 
-### On Mac (first version)
+### On Mac (Apple silicon and Intel)
 
 > [!WARNING]
-> This version has run on a single Mac, an M3 MacBook with macOS 26. It is made for Macs with Apple silicon, on macOS 14 or later.
+> This version has run on a single Mac, an M3 MacBook with macOS 26. The same file is made for Intel Macs too, but it **has not been tested on a real Intel Mac yet**. It needs macOS 14 or later.
 
-1. [Download the `Bidulier-1.21.0.dmg` file](../../releases/download/v1.21.0/Bidulier-1.21.0.dmg).
+1. [Download the `Bidulier-1.22.0.dmg` file](../../releases/download/v1.22.0/Bidulier-1.22.0.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”.
 
 > [!NOTE]
 > **macOS widgets and Bidulier widgets can’t see each other, so they may overlap on the desktop.** Move either one, or hide the macOS ones in System Settings, “Desktop & Dock”: under “Show Widgets”, uncheck “On Desktop”.
 
+**File zones:** macOS asks for permission to control the Finder, to arrange your icons. Zones do not work with desktop stacks and cannot be folded.
+
+**Hide the widgets:** Control + Option + Command + B, or the Bidulier menu. Do it again to bring them back.
+
+**Updates:** Bidulier tells you when a new version is out and opens its download. Then drag it to Applications.
+
 What is missing on Mac:
 
-- file zones, the file shelf, the clipboard, play time, recent games, time per app and volume by app;
-- in-app updates: come back here to download the new version.
+- the file shelf, the clipboard, play time, recent games, time per app and volume by app.
 
 The Bidulier notch sits below the menu bar.
 
 ## Your data stays with you
 
-Bidulier has no account, no ads and no tracking. Your notes, tasks, play time and settings stay on your computer. It goes online only for the weather in the city you choose, the calendars you connect and its own updates.
+Bidulier has no account, no ads and no tracking. Your notes, tasks, play time and settings stay on your computer. It goes online only for the weather in the place you choose, the calendars you connect and its own updates. If you use your location, it is read only when you click, then rounded to about 1 km.
 
 <sub>Weather: <a href="https://open-meteo.com/">Open-Meteo</a>. The screenshots show sample data.</sub>
