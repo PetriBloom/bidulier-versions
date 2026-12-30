@@ -113,12 +113,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.29.0/Bidulier-1.29.0.flatpak): the `Bidulier-1.29.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.29.1/Bidulier-1.29.1.flatpak): the `Bidulier-1.29.1.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.29.0.flatpak
+flatpak install --user ./Bidulier-1.29.1.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -135,7 +135,7 @@ What is missing on Linux:
 > [!WARNING]
 > Tested on an M3 MacBook with macOS 26 (version 1.26.0) and on an Intel Mac with macOS 12 (version 1.22.1). The same file works for both chips. It needs macOS 12 or later.
 
-1. [Download the `Bidulier-1.29.0.dmg` file](../../releases/download/v1.29.0/Bidulier-1.29.0.dmg).
+1. [Download the `Bidulier-1.29.1.dmg` file](../../releases/download/v1.29.1/Bidulier-1.29.1.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”. On macOS 12, it is in System Preferences, “Security & Privacy”, “General” tab.
 
