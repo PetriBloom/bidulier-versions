@@ -44,6 +44,16 @@ Change their colours, let Bidulier pick one at random, or keep your own wallpape
 
 ![The Wallpaper page in the settings](images/decor-en.webp)
 
+### Your own colours
+
+![The Forest wallpaper in pink, with the Colors page open on “In detail”](images/couleurs-en.webp)
+
+- **Palettes:** a ready-made palette, or the colours of one of your photos. The photo stays on your computer.
+- **Overall:** the main colours, lightness and contrast of the whole drawing.
+- **In detail:** click part of the drawing and change its colour, all day or at one time of day only.
+
+Photos, contrast and detail are new in 1.25.0, on Windows; Mac and Linux will follow.
+
 ## Zones to tidy your files
 
 ![Three file zones on the desktop: Projects, Photos and To sort](images/zones-en.webp)
@@ -60,7 +70,7 @@ Hover over it to open it. It also keeps your clipboard, downloads, a timer and y
 
 ![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
 
-Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. New in 1.23.0, on Windows and Linux; the Mac version will follow.
+Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it. New in 1.23.0, on Windows and Linux; the Mac version will follow.
 
 ![Three open notches: glass, yellow and plum](images/encoche-couleurs-en.webp)
 

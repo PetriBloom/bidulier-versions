@@ -44,6 +44,16 @@ Changez leurs couleurs, laissez Bidulier en choisir un au hasard, ou gardez votr
 
 ![La page Décor des réglages](images/decor-fr.webp)
 
+### Vos propres couleurs
+
+![Le décor Forêt en rose, avec la page Couleurs ouverte sur « En détail »](images/couleurs-fr.webp)
+
+- **Palettes :** une palette toute prête, ou les couleurs d’une de vos photos. La photo reste sur votre ordinateur.
+- **Ensemble :** les grandes couleurs, la clarté et le contraste de tout le dessin.
+- **En détail :** cliquez sur une partie du dessin et changez sa couleur, pour toute la journée ou pour un seul moment.
+
+Les photos, le contraste et le détail sont nouveaux dans la 1.25.0, sur Windows ; Mac et Linux suivront.
+
 ## Des zones pour ranger vos fichiers
 
 ![Trois zones de fichiers sur le bureau : Projets, Photos et À trier](images/zones-fr.webp)
@@ -60,7 +70,7 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 
 ![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
 
-Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Nouveau dans la 1.23.0, sur Windows et Linux ; la version Mac suivra.
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Nouveau dans la 1.23.0, sur Windows et Linux ; la version Mac suivra.
 
 ![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
