@@ -23,7 +23,7 @@ jobs:
           gh release upload "v$v" "$f" -R "$GITHUB_REPOSITORY"
           l=$(gh release view "v$v" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name')
           { echo "Windows 10 et 11 : \`Bidulier-Setup-$v.exe\`."
-            if echo "$l" | grep -qx "Bidulier-$v.dmg"; then printf '\nMac à puce Apple ou Intel (macOS 12 ou plus) : `Bidulier-%s.dmg`, essayé sur deux Mac seulement (M3 avec macOS 26, Intel avec macOS 12).\n' "$v"; fi
+            if echo "$l" | grep -qx "Bidulier-$v.dmg"; then printf '\nMac à puce Apple ou Intel (macOS 12 ou plus) : `Bidulier-%s.dmg`. Bidulier a tourné sur deux Mac seulement (M3 avec macOS 26, Intel avec macOS 12), pas forcément dans cette version.\n' "$v"; fi
             if echo "$l" | grep -qx "Bidulier-$v.flatpak"; then printf '\nLinux (GNOME) : `Bidulier-%s.flatpak`, première version, pas encore testée sur un vrai ordinateur.\n' "$v"; fi
             printf '\nInstallation : voir la page d’accueil du projet.\n'; } > notes.md
           gh release edit "v$v" -R "$GITHUB_REPOSITORY" --notes-file notes.md
