@@ -30,7 +30,7 @@ Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur vo
 
 **Nouveau depuis la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
 
-Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud.
+Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud, chacun dans la couleur de votre choix. Pour la météo, écrivez le nom de votre ville ou utilisez votre position (dès la 1.23.0).
 
 ## Vingt décors animés
 
@@ -57,6 +57,12 @@ Regroupez les icônes du bureau dans des zones à votre nom. Vos fichiers resten
 | ![L’onglet Musique de l’encoche](images/musique-fr.webp) | ![L’onglet Contrôles de l’encoche](images/controles-fr.webp) |
 
 Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre presse-papiers, vos téléchargements, un minuteur et vos rappels.
+
+![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
+
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Nouveau dans la 1.23.0, sur Windows et Linux ; la version Mac suivra.
+
+![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
 ## Et aussi
 
@@ -125,6 +131,6 @@ L’encoche de Bidulier se place sous la barre des menus.
 
 ## Vos données restent chez vous
 
-Bidulier n’a ni compte, ni publicité, ni suivi. Vos notes, vos tâches, votre temps de jeu et vos réglages restent sur votre ordinateur. Il va sur Internet seulement pour la météo de la ville que vous choisissez, les calendriers que vous branchez et ses mises à jour.
+Bidulier n’a ni compte, ni publicité, ni suivi. Vos notes, vos tâches, votre temps de jeu et vos réglages restent sur votre ordinateur. Il va sur Internet seulement pour la météo de l’endroit que vous choisissez, les calendriers que vous branchez et ses mises à jour. Si vous utilisez votre position, elle est prise seulement quand vous cliquez, puis arrondie à environ 1 km.
 
 <sub>Météo : <a href="https://open-meteo.com/">Open-Meteo</a>. Les captures montrent des données d’exemple.</sub>

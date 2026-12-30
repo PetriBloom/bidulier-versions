@@ -30,7 +30,7 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New since 1.21.0:** batteries as columns, in the order you choose, today’s date, snow and rain by quarter hour, and two days of calendar hour by hour.
 
-Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars.
+Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
 ## Twenty live wallpapers
 
@@ -57,6 +57,12 @@ Group your desktop icons in zones that you name. Your files stay on the desktop.
 | ![The Music tab of the notch](images/musique-en.webp) | ![The Controls tab of the notch](images/controles-en.webp) |
 
 Hover over it to open it. It also keeps your clipboard, downloads, a timer and your reminders close at hand.
+
+![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
+
+Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. New in 1.23.0, on Windows and Linux; the Mac version will follow.
+
+![Three open notches: glass, yellow and plum](images/encoche-couleurs-en.webp)
 
 ## And more
 
@@ -125,6 +131,6 @@ The Bidulier notch sits below the menu bar.
 
 ## Your data stays with you
 
-Bidulier has no account, no ads and no tracking. Your notes, tasks, play time and settings stay on your computer. It goes online only for the weather in the city you choose, the calendars you connect and its own updates.
+Bidulier has no account, no ads and no tracking. Your notes, tasks, play time and settings stay on your computer. It goes online only for the weather in the place you choose, the calendars you connect and its own updates. If you use your location, it is read only when you click, then rounded to about 1 km.
 
 <sub>Weather: <a href="https://open-meteo.com/">Open-Meteo</a>. The screenshots show sample data.</sub>
