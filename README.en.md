@@ -88,12 +88,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.23.0/Bidulier-1.23.0.flatpak): the `Bidulier-1.23.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.24.0/Bidulier-1.24.0.flatpak): the `Bidulier-1.24.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.23.0.flatpak
+flatpak install --user ./Bidulier-1.24.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
