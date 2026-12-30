@@ -30,6 +30,8 @@ Un bidulier, c’est le meuble où on range ses bidules. Celui-ci se pose sur vo
 
 **Nouveau depuis la 1.21.0 :** les batteries en colonnes, dans l’ordre que vous voulez, la date du jour, la neige et la pluie par quart d’heure, et deux jours de calendrier heure par heure.
 
+**Nouveau dans la 1.26.0 :** Bidulier demande moins de processeur et de mémoire, et un éclair montre ce qui est en charge dans le widget Batteries.
+
 Tirez un bord pour agrandir un widget : il montre plus de détails quand il a plus de place. Le calendrier lit vos agendas Google, Outlook et iCloud, chacun dans la couleur de votre choix. Pour la météo, écrivez le nom de votre ville ou utilisez votre position (dès la 1.23.0).
 
 ## Vingt décors animés
@@ -70,7 +72,7 @@ Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre pre
 
 ![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
 
-Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle.
+Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Sur un MacBook à encoche, elle peut toucher la vraie (dès la 1.26.0).
 
 ![Trois encoches ouvertes : en verre, jaune et prune](images/encoche-couleurs-fr.webp)
 
@@ -98,12 +100,12 @@ Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les
 > [!WARNING]
 > Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
 
-1. [Téléchargez le Flatpak](../../releases/download/v1.25.0/Bidulier-1.25.0.flatpak) : le fichier `Bidulier-1.25.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
+1. [Téléchargez le Flatpak](../../releases/download/v1.26.0/Bidulier-1.26.0.flatpak) : le fichier `Bidulier-1.26.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
 2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.25.0.flatpak
+flatpak install --user ./Bidulier-1.26.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -118,9 +120,9 @@ Ce qui manque sous Linux :
 ### Sur Mac (puce Apple et Intel)
 
 > [!WARNING]
-> Bidulier n’a tourné que sur deux Mac : un MacBook M3 avec macOS 26, et un Mac Intel avec macOS 12. **Les nouveautés de la 1.25.0 n’ont pas encore été essayées sur un Mac.** Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
+> Essayé sur un MacBook M3 avec macOS 26 (version 1.26.0) et sur un Mac Intel avec macOS 12 (version 1.22.1). Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
 
-1. [Téléchargez le fichier `Bidulier-1.25.0.dmg`](../../releases/download/v1.25.0/Bidulier-1.25.0.dmg).
+1. [Téléchargez le fichier `Bidulier-1.26.0.dmg`](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
 3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ». Sur macOS 12, c’est dans Préférences Système, « Sécurité et confidentialité », onglet « Général ».
 
