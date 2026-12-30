@@ -62,6 +62,10 @@ Les photos, le contraste et le détail sont nouveaux dans la 1.25.0 pour les tro
 
 Regroupez les icônes du bureau dans des zones à votre nom. Vos fichiers restent sur le bureau. Un double-clic dans le vide cache toutes les icônes, un autre les ramène.
 
+Deux styles au choix : **Voile**, un fond léger sans contour, ci-dessus, ou **Étagère**, des tablettes sous les icônes, ci-dessous. Vous pouvez aussi coller les zones voisines en un seul ensemble.
+
+![Les trois mêmes zones dans le style Étagère, avec une tablette sous chaque rangée d’icônes](images/zones-etagere-fr.webp)
+
 ## Une encoche en haut de l’écran
 
 | Musique | Contrôles |

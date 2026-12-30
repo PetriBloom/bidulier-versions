@@ -62,6 +62,10 @@ Photos, contrast and detail are new in 1.25.0 on all three systems.
 
 Group your desktop icons in zones that you name. Your files stay on the desktop. Double-click an empty spot to hide every icon, and again to bring them back.
 
+Pick one of two styles: **Veil**, a light background with no outline, shown above, or **Shelf**, with a shelf under each row of icons, shown below. You can also join neighboring zones into a single set.
+
+![The same three zones in the Shelf style, with a shelf under each row of icons](images/zones-etagere-en.webp)
+
 ## A notch at the top of the screen
 
 | Music | Controls |
