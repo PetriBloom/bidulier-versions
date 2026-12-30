@@ -120,7 +120,7 @@ Ce qui manque sous Linux :
 ### Sur Mac (puce Apple et Intel)
 
 > [!WARNING]
-> Bidulier n’a tourné que sur deux Mac : un MacBook M3 avec macOS 26, et un Mac Intel avec macOS 12. **Les nouveautés de la 1.26.0 n’ont pas encore été essayées sur un Mac.** Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
+> Essayé sur un MacBook M3 avec macOS 26 (version 1.26.0) et sur un Mac Intel avec macOS 12 (version 1.22.1). Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
 
 1. [Téléchargez le fichier `Bidulier-1.26.0.dmg`](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
