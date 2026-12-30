@@ -32,6 +32,15 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New in 1.26.0:** Bidulier uses less processor time and memory, and a bolt shows what is charging in the Batteries widget, including AirPods and their case on Mac from 1.26.1.
 
+**New in 1.27.0, on Windows:** the Batteries widget also shows Logitech devices connected through their USB receiver.
+
+![Volume by app in three designs, Spotlight, Mixer and Rings, and play time open on Total](images/volume-jeux-en.webp)
+
+**New in 1.29.0:**
+
+- **Volume by app** comes in three designs: Spotlight, Mixer or Rings (Windows; Linux coming soon).
+- **Play time** has a Total tab that includes your Steam hours. For other stores, enter your earlier hours. You also choose which periods to show and where the game list goes (Windows).
+
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
 
 ## Twenty live wallpapers
@@ -92,7 +101,7 @@ Drag it anywhere along the top of the screen, then pick its colour and the colou
 
 1. [Download the latest version](../../releases/latest): the `Bidulier-Setup-….exe` file.
 2. Open it. It does not ask for administrator rights.
-3. Follow the welcome steps to choose your wallpaper and widgets.
+3. Follow the welcome steps to choose your wallpaper, its colours, your widgets, your notch and how your desktop looks. You can change it all later in the settings.
 
 > [!NOTE]
 > Bidulier does not have a certificate recognized by Windows yet. On the first download, Windows may show “Windows protected your PC”: choose “More info”, then “Run anyway”.
