@@ -38,7 +38,7 @@ In French, a *bidule* is a thingamajig. A *bidulier* is the shelf where you keep
 
 **New in 1.29.0:**
 
-- **Volume by app** comes in three designs: Spotlight, Mixer or Rings (Windows; Linux coming soon).
+- **Volume by app** comes in three designs: Spotlight, Mixer or Rings (Windows and Linux).
 - **Play time** has a Total tab that includes your Steam hours. For other stores, enter your earlier hours. You also choose which periods to show and where the game list goes (Windows).
 
 Drag an edge to resize a widget: it shows more when it has more room. The calendar reads your Google, Outlook and iCloud calendars, each in the colour you choose. For the weather, type the name of your city or use your location (from 1.23.0).
@@ -113,12 +113,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.26.1/Bidulier-1.26.1.flatpak): the `Bidulier-1.26.1.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.29.0/Bidulier-1.29.0.flatpak): the `Bidulier-1.29.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.26.1.flatpak
+flatpak install --user ./Bidulier-1.29.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -135,7 +135,7 @@ What is missing on Linux:
 > [!WARNING]
 > Tested on an M3 MacBook with macOS 26 (version 1.26.0) and on an Intel Mac with macOS 12 (version 1.22.1). The same file works for both chips. It needs macOS 12 or later.
 
-1. [Download the `Bidulier-1.26.1.dmg` file](../../releases/download/v1.26.1/Bidulier-1.26.1.dmg).
+1. [Download the `Bidulier-1.29.0.dmg` file](../../releases/download/v1.29.0/Bidulier-1.29.0.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
 3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”. On macOS 12, it is in System Preferences, “Security & Privacy”, “General” tab.
 
