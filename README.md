@@ -118,9 +118,9 @@ Ce qui manque sous Linux :
 ### Sur Mac (puce Apple et Intel)
 
 > [!WARNING]
-> Bidulier n’a tourné que sur deux Mac : un MacBook M3 avec macOS 26, et un Mac Intel avec macOS 12. **Les nouveautés de la 1.25.0 n’ont pas encore été essayées sur un Mac.** Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
+> Bidulier n’a tourné que sur deux Mac : un MacBook M3 avec macOS 26, et un Mac Intel avec macOS 12. **Les nouveautés de la 1.26.0 n’ont pas encore été essayées sur un Mac.** Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
 
-1. [Téléchargez le fichier `Bidulier-1.25.0.dmg`](../../releases/download/v1.25.0/Bidulier-1.25.0.dmg).
+1. [Téléchargez le fichier `Bidulier-1.26.0.dmg`](../../releases/download/v1.26.0/Bidulier-1.26.0.dmg).
 2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
 3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ». Sur macOS 12, c’est dans Préférences Système, « Sécurité et confidentialité », onglet « Général ».
 
