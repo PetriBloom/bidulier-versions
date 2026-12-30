@@ -52,7 +52,7 @@ Change their colours, let Bidulier pick one at random, or keep your own wallpape
 - **Overall:** the main colours, lightness and contrast of the whole drawing.
 - **In detail:** click part of the drawing and change its colour, all day or at one time of day only.
 
-Photos, contrast and detail are new in 1.25.0, on Windows; Mac and Linux will follow.
+Photos, contrast and detail are new in 1.25.0 on all three systems.
 
 ## Zones to tidy your files
 
@@ -70,7 +70,7 @@ Hover over it to open it. It also keeps your clipboard, downloads, a timer and y
 
 ![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
 
-Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it. New in 1.23.0, on Windows and Linux; the Mac version will follow.
+Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it.
 
 ![Three open notches: glass, yellow and plum](images/encoche-couleurs-en.webp)
 
@@ -98,12 +98,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.24.0/Bidulier-1.24.0.flatpak): the `Bidulier-1.24.0.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.25.0/Bidulier-1.25.0.flatpak): the `Bidulier-1.25.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.24.0.flatpak
+flatpak install --user ./Bidulier-1.25.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
@@ -118,11 +118,11 @@ What is missing on Linux:
 ### On Mac (Apple silicon and Intel)
 
 > [!WARNING]
-> This version has run on a single Mac, an M3 MacBook with macOS 26. The same file is made for Intel Macs too, but it **has not been tested on a real Intel Mac yet**. It needs macOS 14 or later.
+> Bidulier has run on two Macs only: an M3 MacBook with macOS 26, and an Intel Mac with macOS 12. **What is new in 1.25.0 has not been tried on a Mac yet.** The same file works for both chips. It needs macOS 12 or later.
 
-1. [Download the `Bidulier-1.22.0.dmg` file](../../releases/download/v1.22.0/Bidulier-1.22.0.dmg).
+1. [Download the `Bidulier-1.25.0.dmg` file](../../releases/download/v1.25.0/Bidulier-1.25.0.dmg).
 2. Open it, then drag Bidulier to the Applications folder.
-3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”.
+3. Open Bidulier. macOS blocks it the first time, because the app has no Apple certificate: go to System Settings, “Privacy & Security”, then choose “Open Anyway”. On macOS 12, it is in System Preferences, “Security & Privacy”, “General” tab.
 
 > [!NOTE]
 > **macOS widgets and Bidulier widgets can’t see each other, so they may overlap on the desktop.** Move either one, or hide the macOS ones in System Settings, “Desktop & Dock”: under “Show Widgets”, uncheck “On Desktop”.
