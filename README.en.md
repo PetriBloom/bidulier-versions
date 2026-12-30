@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" height="56"></a>
-  <a href="#on-mac-apple-silicon-and-intel"><img src="images/bouton-mac-en.png" alt="Download for Mac" height="56"></a>
-  <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" height="56"></a>
+  <a href="../../releases/latest"><img src="images/bouton-en.png" alt="Download for Windows" width="270"></a>
+  <a href="#on-mac-apple-silicon-and-intel"><img src="images/bouton-mac-en.png" alt="Download for Mac" width="270"></a>
+  <a href="#on-linux-first-version-not-tested-yet"><img src="images/bouton-linux-en.png" alt="Download for Linux" width="270"></a>
 </p>
 
 <p align="center">
