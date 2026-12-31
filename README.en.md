@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="../../releases/download/v1.30.0/Bidulier-Setup-1.30.0.exe"><img src="images/bouton-en.png" alt="Download for Windows" width="270"></a>
-  <a href="../../releases/download/v1.29.1/Bidulier-1.29.1.dmg"><img src="images/bouton-mac-en.png" alt="Download for Mac" width="270"></a>
+  <a href="../../releases/download/v1.30.0/Bidulier-1.30.0.dmg"><img src="images/bouton-mac-en.png" alt="Download for Mac" width="270"></a>
   <a href="../../releases/download/v1.30.0/Bidulier-1.30.0.flatpak"><img src="images/bouton-linux-en.png" alt="Download for Linux" width="270"></a>
 </p>
 
