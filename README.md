@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" width="270"></a>
-  <a href="#sur-mac-puce-apple-et-intel"><img src="images/bouton-mac-fr.png" alt="Télécharger pour Mac" width="270"></a>
-  <a href="#sous-linux-première-version-pas-encore-testée"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" width="270"></a>
+  <a href="../../releases/download/v1.30.0/Bidulier-Setup-1.30.0.exe"><img src="images/bouton-fr.png" alt="Télécharger pour Windows" width="270"></a>
+  <a href="../../releases/download/v1.29.1/Bidulier-1.29.1.dmg"><img src="images/bouton-mac-fr.png" alt="Télécharger pour Mac" width="270"></a>
+  <a href="../../releases/download/v1.30.0/Bidulier-1.30.0.flatpak"><img src="images/bouton-linux-fr.png" alt="Télécharger pour Linux" width="270"></a>
 </p>
 
 <p align="center">
-  Windows 10 et 11 · Mac, puce Apple et Intel · Linux, pas encore testé<br>
+  Windows 10 et 11 · macOS 12 ou plus, puce Apple et Intel · Linux, pas encore testé<br>
   Gratuit · Sans compte ni suivi · En français et en anglais<br>
   <a href="README.en.md">Read this page in English</a>
 </p>
@@ -99,65 +99,6 @@ Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et 
 - **Un dock** pour vos applications préférées, en bas ou sur un côté.
 - **Plusieurs écrans** : le même décor partout, un seul grand dessin, ou un décor par écran.
 - **Quatre styles** de widgets : verre dépoli, plein, coloré ou sans fond.
-
-## Installer
-
-### Sous Windows
-
-1. [Téléchargez la dernière version](../../releases/latest) : le fichier `Bidulier-Setup-….exe`.
-2. Ouvrez-le. Il ne demande pas de droits d’administrateur.
-3. Suivez l’accueil : vous choisissez votre décor, ses couleurs, vos widgets, votre encoche et l’allure de votre bureau. Tout se change ensuite dans les réglages.
-
-> [!NOTE]
-> Bidulier n’a pas encore de certificat reconnu par Windows. Au premier téléchargement, Windows peut afficher « Windows a protégé votre ordinateur » : choisissez « Informations complémentaires », puis « Exécuter quand même ».
-
-Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les propose.
-
-### Sous Linux (première version, pas encore testée)
-
-> [!WARNING]
-> Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
-
-1. [Téléchargez le Flatpak](../../releases/download/v1.30.0/Bidulier-1.30.0.flatpak) : le fichier `Bidulier-1.30.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
-2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
-
-```sh
-sudo apt install flatpak
-flatpak install --user ./Bidulier-1.30.0.flatpak
-flatpak run io.github.petribloom.Bidulier
-```
-
-La première installation télécharge aussi des composants de GNOME, jusqu’à environ 1 Go.
-
-Ce qui manque sous Linux :
-
-- les zones de fichiers, l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents et le temps par application ;
-- l’installation des mises à jour : Bidulier vous dit quand une nouvelle version est sortie, mais il faut l’installer vous-même ;
-- les icônes du bureau, cachées par le décor tant qu’il est en marche ; l’encoche, elle, se place sous la barre du haut.
-
-### Sur Mac (puce Apple et Intel)
-
-> [!WARNING]
-> Essayé sur un MacBook M3 avec macOS 26 (version 1.26.0) et sur un Mac Intel avec macOS 12 (version 1.22.1). Le même fichier convient aux deux puces. Il faut macOS 12 ou plus récent.
-
-1. [Téléchargez le fichier `Bidulier-1.29.1.dmg`](../../releases/download/v1.29.1/Bidulier-1.29.1.dmg).
-2. Ouvrez-le, puis glissez Bidulier dans le dossier Applications.
-3. Ouvrez Bidulier. macOS le bloque la première fois, parce que l’app n’a pas de certificat d’Apple : allez dans Réglages Système, « Confidentialité et sécurité », puis choisissez « Ouvrir quand même ». Sur macOS 12, c’est dans Préférences Système, « Sécurité et confidentialité », onglet « Général ».
-
-> [!NOTE]
-> **Les widgets de macOS et ceux de Bidulier ne se voient pas : ils peuvent se chevaucher sur le bureau.** Déplacez les uns ou les autres, ou masquez ceux de macOS dans Réglages Système, « Bureau et Dock », à la section des widgets.
-
-**Zones de fichiers :** macOS demande la permission de contrôler le Finder, pour ranger vos icônes. Les zones ne marchent pas avec les piles du bureau et ne se replient pas.
-
-**Cacher les widgets :** Contrôle + Option + Commande + B, ou le menu de Bidulier. Refaites-le pour les ramener.
-
-**Mises à jour :** Bidulier vous dit quand une nouvelle version est sortie et ouvre son téléchargement. Il reste à la glisser dans Applications.
-
-Ce qui manque sur Mac :
-
-- l’étagère à fichiers, le presse-papiers, le temps de jeu, les jeux récents, le temps par application et le volume par application.
-
-L’encoche de Bidulier se place sous la barre des menus.
 
 ## Vos données restent chez vous
 
