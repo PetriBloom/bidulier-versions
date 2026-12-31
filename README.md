@@ -83,6 +83,11 @@ Deux styles au choix : **Voile**, un fond léger sans contour, ci-dessus, ou **�
 
 Passez la souris dessus pour l’ouvrir. Elle garde aussi sous la main votre presse-papiers, vos téléchargements, un minuteur et vos rappels.
 
+**Nouveau dans la 1.30.0, sous Windows :**
+
+- **Téléchargements :** glissez un fichier hors de l’encoche vers un dossier, un courriel ou une page web, ou déposez-en un pour le ranger dans ce dossier.
+- **Étagère :** approchez un fichier de l’encoche, elle s’ouvre et le garde sous la main jusqu’à ce que vous le glissiez ailleurs.
+
 ![La page Encoche des réglages, avec une encoche bleu nuit placée à gauche](images/encoche-fr.webp)
 
 Glissez-la où vous voulez en haut de l’écran, puis choisissez sa couleur et celle de son texte. Le fond peut être uni ou en verre. Dès la 1.25.0, les zones et les widgets se placent autour d’elle. Sur un MacBook à encoche, elle peut toucher la vraie (dès la 1.26.0).
@@ -113,12 +118,12 @@ Ensuite, Bidulier cherche ses mises à jour, vérifie leur signature et vous les
 > [!WARNING]
 > Cette version n’a pas encore été testée sur un vrai ordinateur : elle a seulement tourné dans un bureau Ubuntu 26.04 simulé. Elle est faite pour GNOME, le bureau d’Ubuntu.
 
-1. [Téléchargez le Flatpak](../../releases/download/v1.29.1/Bidulier-1.29.1.flatpak) : le fichier `Bidulier-1.29.1.flatpak`, pour les processeurs Intel et AMD (x86-64).
+1. [Téléchargez le Flatpak](../../releases/download/v1.30.0/Bidulier-1.30.0.flatpak) : le fichier `Bidulier-1.30.0.flatpak`, pour les processeurs Intel et AMD (x86-64).
 2. Ouvrez un terminal dans le dossier du fichier, puis lancez :
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.29.1.flatpak
+flatpak install --user ./Bidulier-1.30.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 

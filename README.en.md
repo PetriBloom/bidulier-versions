@@ -83,6 +83,11 @@ Pick one of two styles: **Veil**, a light background with no outline, shown abov
 
 Hover over it to open it. It also keeps your clipboard, downloads, a timer and your reminders close at hand.
 
+**New in 1.30.0, on Windows:**
+
+- **Downloads:** drag a file out of the notch into a folder, an email or a web page, or drop one in to put it in that folder.
+- **Shelf:** bring a file to the notch and it opens, then holds the file until you drag it somewhere else.
+
 ![The Notch page in the settings, with a midnight blue notch placed on the left](images/encoche-en.webp)
 
 Drag it anywhere along the top of the screen, then pick its colour and the colour of its text. The background can be solid or glass. From 1.25.0, zones and widgets arrange themselves around it. On a MacBook with a notch, it can touch the real one (from 1.26.0).
@@ -113,12 +118,12 @@ After that, Bidulier looks for its own updates, checks their signature and offer
 > [!WARNING]
 > This version has not been tested on a real computer yet: it has only run in a simulated Ubuntu 26.04 desktop. It is made for GNOME, Ubuntu’s desktop.
 
-1. [Download the Flatpak](../../releases/download/v1.29.1/Bidulier-1.29.1.flatpak): the `Bidulier-1.29.1.flatpak` file, for Intel and AMD processors (x86-64).
+1. [Download the Flatpak](../../releases/download/v1.30.0/Bidulier-1.30.0.flatpak): the `Bidulier-1.30.0.flatpak` file, for Intel and AMD processors (x86-64).
 2. Open a terminal in the folder where you saved it, then run:
 
 ```sh
 sudo apt install flatpak
-flatpak install --user ./Bidulier-1.29.1.flatpak
+flatpak install --user ./Bidulier-1.30.0.flatpak
 flatpak run io.github.petribloom.Bidulier
 ```
 
